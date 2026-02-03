@@ -1,0 +1,52 @@
+
+
+<suite name="Suite">
+  <test name="LoginTest" enabled = "false">
+    <classes>
+      <class name="tests.LoginTest"  />
+          </classes>
+  </test> <!-- Test -->
+  
+  
+    <test name="AlretText" enabled = "false">
+    <classes>
+      <class name="tests.AlretText"  />
+          </classes>
+  </test> <!-- Test -->
+  
+  
+  <test name="TestBoxTest" enabled = "false">
+    <classes>
+      <class name="tests.TestBoxTest" />
+      
+    </classes>
+  </test> <!-- Test -->
+  
+  
+  
+  
+  <test name="CheckBoxTest" enabled = "false">
+    <classes>
+      <class name="tests.CheckBoxTest" />
+      
+    </classes>
+  </test> <!-- Test -->
+   <test name="NewWebTable" enabled = "false">
+    <classes>
+      <class name="tests.NewWebTable" />
+      
+    </classes>
+  </test> <!-- Test -->
+  
+      <test name="NestedTestFile" enabled = "true">
+    <classes>
+      <class name="tests.NestedTestFile"  />
+          </classes>
+  </test> <!-- Test -->
+  
+ 
+  
+</suite> <!-- Suite -->
+
+ 
+ 

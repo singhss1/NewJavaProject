@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="7" passed="7" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-02-02T16:22:44 IST" name="Default suite" finished-at="2026-02-02T16:22:58 IST" duration-ms="14088">
+    <groups>
+    </groups>
+    <test started-at="2026-02-02T16:22:44 IST" name="Default test" finished-at="2026-02-02T16:22:58 IST" duration-ms="14088">
+      <class name="tests.AlretText">
+        <test-method is-config="true" signature="launch()[pri:0, instance:tests.AlretText@3b69e7d1]" started-at="2026-02-02T16:22:44 IST" name="launch" finished-at="2026-02-02T16:22:48 IST" duration-ms="4064" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launch -->
+        <test-method signature="clickonclose()[pri:1, instance:tests.AlretText@3b69e7d1]" started-at="2026-02-02T16:22:48 IST" name="clickonclose" finished-at="2026-02-02T16:22:50 IST" duration-ms="2147" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clickonclose -->
+        <test-method signature="clickonpratic()[pri:2, instance:tests.AlretText@3b69e7d1]" started-at="2026-02-02T16:22:50 IST" name="clickonpratic" finished-at="2026-02-02T16:22:52 IST" duration-ms="1850" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clickonpratic -->
+        <test-method signature="clickonalertframe()[pri:3, instance:tests.AlretText@3b69e7d1]" started-at="2026-02-02T16:22:52 IST" name="clickonalertframe" finished-at="2026-02-02T16:22:52 IST" duration-ms="129" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clickonalertframe -->
+        <test-method signature="clickonalert()[pri:4, instance:tests.AlretText@3b69e7d1]" started-at="2026-02-02T16:22:52 IST" name="clickonalert" finished-at="2026-02-02T16:22:52 IST" duration-ms="148" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clickonalert -->
+        <test-method signature="clickonwaitalert()[pri:5, instance:tests.AlretText@3b69e7d1]" started-at="2026-02-02T16:22:52 IST" name="clickonwaitalert" finished-at="2026-02-02T16:22:57 IST" duration-ms="5313" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clickonwaitalert -->
+        <test-method signature="myconfirma()[pri:6, instance:tests.AlretText@3b69e7d1]" started-at="2026-02-02T16:22:57 IST" name="myconfirma" finished-at="2026-02-02T16:22:57 IST" duration-ms="147" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- myconfirma -->
+        <test-method signature="mypromt()[pri:7, instance:tests.AlretText@3b69e7d1]" started-at="2026-02-02T16:22:57 IST" name="mypromt" finished-at="2026-02-02T16:22:58 IST" duration-ms="184" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mypromt -->
+      </class> <!-- tests.AlretText -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
